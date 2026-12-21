@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PrésenceManager</string>
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="validate_attendance">Valider l’appel</string>
+    <string name="welcome">Bienvenue, Formateur</string>
+    <string name="choose_feature">Choisissez une fonctionnalité</string>
+    <string name="trainees_count">%1$d stagiaires</string>
+</resources>
