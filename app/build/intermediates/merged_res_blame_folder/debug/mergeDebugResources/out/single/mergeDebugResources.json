@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_activity_historique.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\activity_historique.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_activity_statistiques.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\activity_statistiques.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_item_groupe.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\item_groupe.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_activity_groupes.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\activity_groupes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_activity_appel.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\activity_appel.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\menu_menu_popup_dashboard.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\menu\\menu_popup_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_activity_presences.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\activity_presences.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\menu_menu_cab_dashboard.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\menu\\menu_cab_dashboard.xml"
+    },
+    {
+        "merged": "com.jawhara.presencemanager.app-debug-37:/anim_fade_in.xml.flat",
+        "source": "com.jawhara.presencemanager.app-main-39:/anim/fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\drawable_logo_presence.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\drawable\\logo_presence.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_item_stagiaire.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\item_stagiaire.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-debug-37:\\drawable_badge_background.xml.flat",
+        "source": "C:\\Users\\Jawhara\\.gradle\\daemon\\9.6.0\\com.jawhara.presencemanager.app-main-39:\\drawable\\badge_background.xml"
+    }
+]

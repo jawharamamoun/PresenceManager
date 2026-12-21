@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8FAFC">
+
+    <!-- En-tête -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:background="#1E3A5F"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gestion des présences"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="23sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Groupe DEVAM201"
+            android:textColor="#CBD5E1"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+
+    <!-- Compteurs -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/txtPresents"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Présents : 0"
+            android:textStyle="bold"
+            android:textColor="#15803D" />
+
+        <TextView
+            android:id="@+id/txtAbsents"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Absents : 0"
+            android:textStyle="bold"
+            android:textColor="#B91C1C" />
+
+        <TextView
+            android:id="@+id/txtTotal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Total : 6"
+            android:textStyle="bold"
+            android:textColor="#1E3A5F" />
+
+    </LinearLayout>
+
+    <!-- Liste des étudiants -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPresences"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:clipToPadding="false" />
+
+    <!-- Bouton de validation -->
+    <Button
+        android:id="@+id/btnValiderAppel"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="16dp"
+        android:text="Valider l'appel"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#1E3A5F" />
+
+</LinearLayout>
